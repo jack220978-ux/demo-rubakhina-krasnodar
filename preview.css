@@ -1,0 +1,15 @@
+@font-face{font-family:Manrope;src:url(assets/fonts/manrope-latin.woff2) format("woff2");font-weight:400 800;font-display:swap}
+@font-face{font-family:Manrope;src:url(assets/fonts/manrope-cyrillic.woff2) format("woff2");font-weight:400 800;font-display:swap;unicode-range:U+0400-052F}
+@font-face{font-family:Unbounded;src:url(assets/fonts/unbounded-latin.woff2) format("woff2");font-weight:400 900;font-display:swap}
+@font-face{font-family:Unbounded;src:url(assets/fonts/unbounded-cyrillic.woff2) format("woff2");font-weight:400 900;font-display:swap;unicode-range:U+0400-052F}
+:root{--f-display:Unbounded,sans-serif;--f-text:Manrope,sans-serif;--c-canvas:#F1F4E6;--c-surface:#FBFCF6;--c-ink:#2A3524;--c-ink-soft:#4B5943;--c-accent:#4F6538;--c-accent-ink:#FFFFFF;--c-accent-deep:#4F6538;--h1k:.86}
+.s-hero__photo img{aspect-ratio:2.15;object-position:50% 51%}
+.s-hero__bg img{opacity:.29}
+.service-line{display:flex;flex-wrap:wrap;justify-content:space-between;gap:.4rem .8rem;padding:12px 0;border-bottom:1px solid var(--hair)}
+.service-line span,.secondary{color:var(--c-ink-soft);font-size:.85rem}
+.secondary,.s-rating a{text-underline-offset:3px}
+.s-widget a{overflow-wrap:anywhere;text-align:center}
+.s-bar__brand{min-width:0;overflow-wrap:anywhere}
+.s-bar__brand i{flex-shrink:0}
+.s-contacts a{overflow-wrap:anywhere}
+@media(max-width:600px){.s-bar .s-btn{display:none}.s-hero h1{font-size:clamp(1.55rem,7.5vw,2.2rem)}.s-hero__bg{width:100%;left:0}.s-hero__photo{display:block;margin-top:1rem}.s-hero__photo img{aspect-ratio:2.35}.s-hero{gap:1.4rem}}
